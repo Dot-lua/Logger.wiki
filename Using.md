@@ -1,4 +1,5 @@
 ## Logger:new({Debug = true/false})
+Initializes the logger with the specified options
 
 ## Logger:Debug(String Text)
 Sends a debug message<br>
