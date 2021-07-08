@@ -1,14 +1,14 @@
-# Logger:new({Debug = true/false})
+## Logger:new({Debug = true/false})
 
-# Logger:Debug(String Text)
+## Logger:Debug(String Text)
 Sends a debug message<br>
 Needs the Debug option on true<br>
 
-# Logger:Info(String Text)
+## Logger:Info(String Text)
 Sends a info message
 
-# Logger:Warn(String Text)
+## Logger:Warn(String Text)
 Sends a warning message
 
-# Logger:Error(String Text)
+## Logger:Error(String Text)
 Sends a error message
